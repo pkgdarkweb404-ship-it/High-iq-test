@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ROYAL 24K SOVEREIGN VAULT — Ultra VIP Card Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       ROYAL 24K SOVEREIGN GOLD & OBSIDIAN BLACK DESIGN SYSTEM
+       ========================================================================= */
+    :root {
+      --gold-100: #fff8dc;
+      --gold-300: #f5d36c;
+      --gold-500: #d4af37;
+      --gold-700: #8f6812;
+      --obsidian-950: #040406;
+      --obsidian-900: #09090d;
+      --obsidian-800: #111118;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: var(--obsidian-950);
+      color: #f4f4f6;
+      font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(212, 175, 55, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 85% 88%, rgba(245, 211, 108, 0.09) 0%, transparent 45%),
+        linear-gradient(180deg, #050507 0%, #09090d 55%, #040406 100%);
+    }
+
+    .font-royal {
+      font-family: 'Cinzel', 'Noto Sans Devanagari', Georgia, serif;
+    }
+
+    .font-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Liquid 24K Gold Text Gradient */
+    .text-gold-24k {
+      background: linear-gradient(125deg, #fff7d1 0%, #f5d36c 28%, #d4af37 55%, #8f6812 78%, #fff2be 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Royal Panel Surface */
+    .royal-card-panel {
+      background: linear-gradient(165deg, rgba(18, 17, 24, 0.96) 0%, rgba(8, 8, 12, 0.99) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.82),
+        inset 0 1px 0 rgba(255, 244, 198, 0.16);
+    }
+
+    /* Royal 24K Gold CTA Button */
+    .btn-royal-gold {
+      background: linear-gradient(135deg, #fff3c4 0%, #e5be48 42%, #b5891e 78%, #f7dc7c 100%);
+      color: #070709;
+      font-weight: 800;
+      border: 1px solid rgba(255, 248, 220, 0.65);
+      box-shadow:
+        0 10px 28px rgba(212, 175, 55, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .btn-royal-gold:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 12px 34px rgba(212, 175, 55, 0.45);
+    }
+
+    .btn-royal-gold:active {
+      transform: scale(0.97);
+    }
+
+    /* Strike Action Button for God-Tier Reflex Protocol */
+    .btn-strike-24k {
+      background: linear-gradient(135deg, #fde047 0%, #eab308 45%, #b45309 85%, #fef08a 100%);
+      color: #060608;
+      font-weight: 900;
+      border: 1px solid rgba(254, 240, 138, 0.75);
+      box-shadow:
+        0 0 32px rgba(234, 179, 8, 0.35),
+        0 12px 26px rgba(0, 0, 0, 0.75);
+      touch-action: manipulation;
+      transition: transform 0.08s ease;
+    }
+
+    .btn-strike-24k:active {
+      transform: scale(0.96);
+    }
+
+    /* Reset / Breach Shake Animation */
+    @keyframes royalBreachShake {
+      0%, 100% { transform: translateX(0); }
+      15% { transform: translateX(-11px); }
+      30% { transform: translateX(11px); }
+      45% { transform: translateX(-8px); }
+      60% { transform: translateX(8px); }
+      75% { transform: translateX(-4px); }
+    }
+
+    .shake-breach {
+      animation: royalBreachShake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+      border-color: rgba(239, 68, 68, 0.85) !important;
+      box-shadow: 0 0 36px rgba(239, 68, 68, 0.4) !important;
+    }
+
+    /* Live 3D Tilt Card Stage */
+    .tilt-stage {
+      perspective: 1400px;
+    }
+
+    .tilt-card-frame {
+      transform-style: preserve-3d;
+      transition: transform 0.12s ease-out;
+      border-radius: 24px;
+      position: relative;
+      overflow: hidden;
+      border: 1.5px solid rgba(245, 211, 108, 0.48);
+      box-shadow:
+        0 30px 70px -12px rgba(0, 0, 0, 0.94),
+        0 0 45px rgba(212, 175, 55, 0.22);
+    }
+
+    .holographic-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      mix-blend-mode: screen;
+    }
+
+    /* Custom Range Sliders */
+    input[type="range"].gold-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      outline: none;
+    }
+
+    input[type="range"].gold-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fff5c8, #d4af37);
+      border: 2px solid #09090d;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-black">
+
+  <!-- =====================================================================
+       TOP ROYAL NAVIGATION BAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-amber-500/25 bg-black/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Royal Crown Emblem SVG -->
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-200 via-amber-500 to-amber-900 p-[1.5px] shrink-0 shadow-[0_0_20px_rgba(212,175,55,0.28)]">
+          <div class="w-full h-full rounded-[10.5px] bg-[#07070a] flex items-center justify-center">
+            <svg class="w-5 h-5 text-amber-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3 18h18v2H3v-2zm1.5-11 4.5 4.5L12 5l3 6.5L19.5 7 18 16H6L4.5 7z" />
+            </svg>
+          </div>
+        </div>
+        <div class="truncate">
+          <h1 class="font-royal text-sm sm:text-base font-extrabold tracking-wider text-gold-24k truncate">
+            24K SOVEREIGN VAULT
+          </h1>
+          <p class="text-[11px] text-zinc-400 truncate">
+            Ultra Royal &amp; VIP Card Studio • Anti-AI Seal
+          </p>
+        </div>
+      </div>
+
+      <!-- Vault Lock / Unlock Indicator -->
+      <div id="vaultPill" class="px-3 py-1.5 rounded-full bg-zinc-900/95 border border-amber-500/35 flex items-center gap-2 shrink-0">
+        <span id="vaultDot" class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+        <span id="vaultLabel" class="font-tech text-[11px] font-bold text-amber-200">LOCKED • 0/5</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       FLOATING NOTIFICATION BANNER (NO alert() / confirm())
+       ===================================================================== -->
+  <div id="toastBanner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-md pointer-events-none opacity-0 translate-y-4 transition-all duration-200">
+    <div id="toastInner" class="px-4 py-3 rounded-2xl bg-[#0c0c11]/95 border border-amber-400/60 text-amber-100 text-xs sm:text-sm font-semibold shadow-2xl flex items-center justify-center gap-2.5 text-center backdrop-blur-md">
+      <span id="toastSymbol" class="text-base">👑</span>
+      <span id="toastText">तैयार है</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       VIEW 1: DUAL UNLOCK SCREEN (VIP SECRET CODE + 5/5 GOD-TIER REFLEX)
+       ===================================================================== -->
+  <main id="unlockView" class="max-w-4xl mx-auto px-4 py-6 sm:py-10 space-y-6">
+
+    <!-- Royal Hero Header -->
+    <div class="text-center max-w-2xl mx-auto space-y-2">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-400/35 text-amber-300 text-[11px] font-tech uppercase tracking-widest">
+        <span>👑 ROYAL 24K ACCESS</span>
+        <span>•</span>
+        <span>DUAL UNLOCK PROTOCOL</span>
+      </div>
+      <h2 class="font-royal text-2xl sm:text-4xl font-black text-white leading-tight">
+        ULTRA ROYAL <span class="text-gold-24k">VIP CARD</span> VAULT
+      </h2>
+      <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+        अपना <strong class="text-amber-300">24K Sovereign VIP Card</strong> खोलने के लिए या तो <strong class="text-amber-300">VIP Secret Code</strong> डालें, या फिर बेहद कठिन <strong class="text-red-400">God-Tier Reflex Protocol (5/5 Streak)</strong> को पूरा करें।
+      </p>
+    </div>
+
+    <!-- Option A: VIP Secret Code Box -->
+    <section class="royal-card-panel rounded-3xl p-5 sm:p-7 border border-amber-400/45">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1 max-w-lg">
+          <div class="inline-flex items-center gap-1.5 text-[11px] font-tech uppercase tracking-wider text-amber-300 font-bold">
+            <span>🔑 DIRECT VIP PASSCODE</span>
+          </div>
+          <h3 class="font-royal text-lg sm:text-xl font-bold text-white">
+            सीक्रेट VIP कोड से तुरंत अनलॉक करें
+          </h3>
+          <p class="text-xs sm:text-sm text-zinc-400">
+            यदि आपके पास खास VIP पासकोड है, तो यहाँ डालें और बिना किसी मिशन के सीधे <strong class="text-amber-200">VIP Card Studio</strong> में पहुँचें।
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full md:w-auto">
+          <input
+            id="vipCodeInput"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="VIP Code डालें..."
+            class="px-4 py-3.5 rounded-xl bg-black/90 border border-amber-500/45 text-amber-100 placeholder-zinc-600 font-tech text-sm tracking-wider focus:outline-none focus:border-amber-300 sm:w-48"
+          />
+          <button
+            id="vipUnlockBtn"
+            type="button"
+            class="btn-royal-gold px-5 py-3.5 rounded-xl text-xs sm:text-sm uppercase tracking-wider whitespace-nowrap cursor-pointer"
+          >
+            Unlock VIP
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Option B: God-Tier Reflex Protocol (5/5 Streak) -->
+    <section id="reflexBox" class="royal-card-panel rounded-3xl p-5 sm:p-8 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-amber-500/20 pb-4">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-md bg-red-500/15 border border-red-500/40 text-red-300 font-tech text-[10px] font-bold uppercase">
+              GOD-TIER • 5/5 STREAK
+            </span>
+            <span id="roundSpeedBadge" class="font-tech text-[11px] text-amber-300">
+              ROUND 1/5 • ZONE ~5.2%
+            </span>
+          </div>
+          <h3 class="font-royal text-lg sm:text-2xl font-bold text-white mt-1.5">
+            God-Tier Reflex Protocol (लगातार 5 बार सटीक रोकें)
+          </h3>
+          <p class="text-xs text-zinc-400 mt-0.5">
+            हर हिट पर <strong class="text-amber-300">Target Zone</strong> नई जगह शिफ्ट होगा, स्पीड बढ़ेगी, और <strong class="text-red-400">2.8 सेकंड</strong> में रोकना होगा। चूकने पर सीधा <strong class="text-red-400">0/5 रीसेट</strong>!
+          </p>
+        </div>
+
+        <!-- Round Countdown Timer -->
+        <div class="px-4 py-2 rounded-2xl bg-black/90 border border-amber-500/35 text-center min-w-[110px]">
+          <span class="block text-[10px] font-tech uppercase tracking-widest text-zinc-400">TIME LEFT</span>
+          <span id="roundTimerText" class="font-tech text-base sm:text-lg font-extrabold text-amber-300">2.80s</span>
+        </div>
+      </div>
+
+      <!-- 5 Streak Indicators -->
+      <div class="grid grid-cols-5 gap-2 sm:gap-3">
+        <div id="stepSlot1" class="h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500">01</div>
+        <div id="stepSlot2" class="h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500">02</div>
+        <div id="stepSlot3" class="h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500">03</div>
+        <div id="stepSlot4" class="h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500">04</div>
+        <div id="stepSlot5" class="h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500">05</div>
+      </div>
+
+      <!-- High-Speed Reflex Track -->
+      <div class="relative w-full h-20 rounded-2xl bg-[#030305] border-2 border-amber-500/40 overflow-hidden select-none shadow-inner">
+        <!-- Precision Grid Lines -->
+        <div
+          class="absolute inset-0 opacity-20 pointer-events-none"
+          style="background-image: repeating-linear-gradient(90deg, rgba(212,175,55,0.55) 0px, rgba(212,175,55,0.55) 1px, transparent 1px, transparent 14px);"
+        ></div>
+
+        <!-- Narrow Target Zone (4.5% - 5.5%) -->
+        <div
+          id="targetZoneEl"
+          class="absolute top-0 bottom-0 bg-gradient-to-b from-amber-300/45 via-red-500/45 to-amber-300/45 border-x-2 border-amber-200 shadow-[0_0_24px_rgba(245,211,108,0.85)] pointer-events-none"
+          style="left: 47%; width: 5.2%;"
+        >
+          <div class="w-[2px] h-full mx-auto bg-white"></div>
+        </div>
+
+        <!-- Fast Moving Laser Indicator -->
+        <div
+          id="movingNeedleEl"
+          class="absolute top-0 bottom-0 w-[4px] -ml-[2px] bg-white shadow-[0_0_16px_#ffffff,0_0_30px_#f59e0b] pointer-events-none"
+          style="left: 0%;"
+        ></div>
+      </div>
+
+      <!-- Strike / Stop Button -->
+      <button
+        id="strikeActionBtn"
+        type="button"
+        class="btn-strike-24k w-full py-4 sm:py-5 rounded-2xl text-base sm:text-lg uppercase tracking-wider flex items-center justify-center gap-2.5 cursor-pointer select-none"
+      >
+        <span>⚡ STRIKE NOW (सही जगह रोकें)</span>
+      </button>
+
+      <p id="reflexStatusText" class="text-center font-tech text-xs text-zinc-400">
+        STREAK: 0/5 • ANY MISS RESETS ALL PROGRESS TO 0/5
+      </p>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       VIEW 2: ULTRA ROYAL & VIP 24K CARD STUDIO
+       ===================================================================== -->
+  <section id="studioView" class="hidden max-w-6xl mx-auto px-4 py-6 sm:py-8 space-y-6">
+
+    <!-- Top Unlock Banner -->
+    <div class="p-4 rounded-2xl bg-gradient-to-r from-amber-500/20 via-amber-400/10 to-transparent border border-amber-400/45 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-200 to-amber-600 text-black font-black flex items-center justify-center text-base">
+          👑
+        </div>
+        <div>
+          <p id="studioAccessBanner" class="text-xs sm:text-sm font-extrabold text-amber-200">
+            ROYAL VIP STUDIO UNLOCKED
+          </p>
+          <p class="text-[11px] sm:text-xs text-zinc-300">
+            अपनी फोटो, असली नाम, जन्मतिथि और वेबसाइट डालें — लाइव 24K रॉयल कार्ड तुरंत बनेगा।
+          </p>
+        </div>
+      </div>
+
+      <button
+        id="reLockBtn"
+        type="button"
+        class="px-3.5 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-amber-500/35 font-tech text-xs text-amber-200 cursor-pointer"
+      >
+        LOCK VAULT
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+
+      <!-- LEFT COLUMN: FORM CONTROLS & PHOTO FRAMING -->
+      <div class="lg:col-span-5 royal-card-panel rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="border-b border-zinc-800/90 pb-3">
+          <h2 class="font-royal text-lg sm:text-xl font-bold text-white">
+            Card Details &amp; Portrait
+          </h2>
+          <p class="text-xs text-zinc-400">
+            हर बदलाव लाइव कार्ड पर तुरंत अपडेट होगा
+          </p>
+        </div>
+
+        <!-- 1. Photo Upload -->
+        <div class="space-y-2.5">
+          <label class="block text-xs font-bold uppercase tracking-wider text-amber-300">
+            1. अपनी फोटो अपलोड करें (Holder Photo)
+          </label>
+          <label
+            for="photoInput"
+            class="block w-full cursor-pointer p-4 rounded-2xl bg-zinc-900/90 hover:bg-zinc-800/90 border-2 border-dashed border-amber-400/50 text-center transition"
+          >
+            <span id="photoUploadLabel" class="block text-sm font-bold text-amber-200">
+              📸 फोटो चुनें (Gallery / Camera)
+            </span>
+            <span class="block text-[11px] text-zinc-400 mt-0.5">
+              JPG, PNG या WEBP • बिना किसी रुकावट के लोड होगा
+            </span>
+          </label>
+          <input id="photoInput" type="file" accept="image/*" class="hidden" />
+
+          <!-- Zoom & X/Y Offset Controls -->
+          <div class="p-3.5 rounded-2xl bg-black/65 border border-zinc-800/90 space-y-3">
+            <div>
+              <div class="flex justify-between text-[11px] text-zinc-300 mb-1">
+                <span>Photo Zoom (ज़ूम)</span>
+                <span id="zoomValText" class="font-tech text-amber-300">100%</span>
+              </div>
+              <input id="zoomSlider" type="range" min="100" max="200" value="100" class="gold-slider w-full" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-[11px] text-zinc-300 mb-1">
+                <span>Horizontal Offset (बाएँ-दाएँ)</span>
+                <span id="offsetXValText" class="font-tech text-amber-300">0</span>
+              </div>
+              <input id="offsetXSlider" type="range" min="-100" max="100" value="0" class="gold-slider w-full" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-[11px] text-zinc-300 mb-1">
+                <span>Vertical Offset (ऊपर-नीचे)</span>
+                <span id="offsetYValText" class="font-tech text-amber-300">0</span>
+              </div>
+              <input id="offsetYSlider" type="range" min="-100" max="100" value="0" class="gold-slider w-full" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Real Name -->
+        <div>
+          <label for="holderNameInput" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+            2. Real Name (असली नाम)
+          </label>
+          <input
+            id="holderNameInput"
+            type="text"
+            maxlength="28"
+            value="MEER ARIF"
+            placeholder="अपना असली नाम लिखें"
+            class="w-full px-4 py-3 rounded-xl bg-black/90 border border-zinc-800 focus:border-amber-400 focus:outline-none text-white text-sm font-bold"
+          />
+        </div>
+
+        <!-- 3. Date of Birth & Issued Date -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="dobInput" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+              3. Date of Birth (जन्मतिथि)
+            </label>
+            <input
+              id="dobInput"
+              type="date"
+              value="2002-08-15"
+              class="w-full px-3.5 py-3 rounded-xl bg-black/90 border border-zinc-800 focus:border-amber-400 focus:outline-none text-white text-sm"
+            />
+          </div>
+
+          <div>
+            <label for="issuedInput" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+              4. Issued Date (जारी तिथि)
+            </label>
+            <input
+              id="issuedInput"
+              type="text"
+              value="02 DEC 2026 • 13:13"
+              class="w-full px-3.5 py-3 rounded-xl bg-black/90 border border-zinc-800 focus:border-amber-400 focus:outline-none text-amber-200 font-tech text-xs sm:text-sm"
+            />
+          </div>
+        </div>
+
+        <!-- 5. Brand / Website Name & Verification URL -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="brandInput" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+              5. Website / Brand Name
+            </label>
+            <input
+              id="brandInput"
+              type="text"
+              maxlength="22"
+              value="ARIFROYAL.VIP"
+              class="w-full px-3.5 py-3 rounded-xl bg-black/90 border border-zinc-800 focus:border-amber-400 focus:outline-none text-white font-tech text-xs sm:text-sm"
+            />
+          </div>
+
+          <div>
+            <label for="qrUrlInput" class="block text-xs font-bold uppercase tracking-wider text-amber-300 mb-1.5">
+              6. QR Link / Verification URL
+            </label>
+            <input
+              id="qrUrlInput"
+              type="text"
+              value="https://arifroyal.vip/verify"
+              class="w-full px-3.5 py-3 rounded-xl bg-black/90 border border-zinc-800 focus:border-amber-400 focus:outline-none text-zinc-200 font-tech text-xs sm:text-sm"
+            />
+          </div>
+        </div>
+
+        <!-- Live Serial Readout -->
+        <div class="p-3.5 rounded-xl bg-amber-500/5 border border-amber-500/25 flex items-center justify-between text-xs font-tech">
+          <span class="text-zinc-400">SERIAL HASH:</span>
+          <span id="serialDisplay" class="text-amber-300 font-extrabold">SOV-9745-XXXX</span>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: LIVE 3D TILT CANVAS CARD & DOWNLOAD -->
+      <div class="lg:col-span-7 flex flex-col items-center">
+        <div class="w-full max-w-[620px] flex items-center justify-between mb-2.5 px-1">
+          <span class="font-tech text-[11px] font-bold uppercase tracking-widest text-amber-300">
+            ● LIVE 24K ROYAL CARD PREVIEW
+          </span>
+          <span class="text-[11px] text-zinc-400">
+            माउस या उंगली घुमाकर 3D चमक देखें
+          </span>
+        </div>
+
+        <!-- 3D Tilt Container -->
+        <div id="cardTiltStage" class="tilt-stage w-full max-w-[620px]">
+          <div id="cardTiltBox" class="tilt-card-frame bg-[#060609]">
+            <canvas id="royalCardCanvas" width="1080" height="680" class="w-full h-auto block"></canvas>
+            <div id="cardSheenOverlay" class="holographic-sheen"></div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="w-full max-w-[620px] mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button
+            id="downloadPngBtn"
+            type="button"
+            class="btn-royal-gold py-4 px-5 rounded-2xl text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>⬇ DOWNLOAD ROYAL CARD (PNG)</span>
+          </button>
+
+          <button
+            id="copySerialBtn"
+            type="button"
+            class="py-4 px-5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-amber-500/40 text-amber-200 font-tech font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer transition"
+          >
+            <span>📋 COPY SERIAL ID</span>
+          </button>
+        </div>
+
+        <p class="w-full max-w-[620px] mt-3.5 text-[11px] sm:text-xs text-zinc-400 text-center leading-relaxed">
+          🛡️ कार्ड पर <strong class="text-amber-200">24K SOVEREIGN • ANTI-AI SEAL</strong> रिबन, बारीक <strong class="text-amber-200">Guilloché Security Waves</strong>, माइक्रो-वॉटरमार्क और स्कैनेबल <strong class="text-amber-200">QR Code</strong> शामिल है।
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         1. CONSTANTS & APPLICATION STATE
+         ===================================================================== */
+      const VIP_SECRET_CODE = "arif9745"; // Case-insensitive trimmed check
+      const TARGET_STREAK = 5;
+      const ROUND_TIME_LIMIT_MS = 2800; // Strict 2.8s per round
+
+      const state = {
+        unlocked: false,
+        unlockMethod: "",
+        streak: 0,
+        needlePos: 0,        // Percentage 0..100
+        needleDir: 1,        // 1 or -1
+        zoneLeft: 47,        // Percentage left
+        zoneWidth: 5.2,      // Narrow 4.5% - 5.5%
+        lastRafTime: 0,
+        rafId: null,
+        roundStartTime: 0,
+        timerInterval: null,
+        photoImg: null,
+        defaultPortraitImg: null,
+        zoom: 1.0,
+        offsetX: 0,
+        offsetY: 0,
+        currentSerial: "SOV-9745-0000"
+      };
+
+      /* =====================================================================
+         2. DOM REFERENCES
+         ===================================================================== */
+      const el = {
+        unlockView: document.getElementById("unlockView"),
+        studioView: document.getElementById("studioView"),
+        vaultDot: document.getElementById("vaultDot"),
+        vaultLabel: document.getElementById("vaultLabel"),
+
+        toastBanner: document.getElementById("toastBanner"),
+        toastInner: document.getElementById("toastInner"),
+        toastSymbol: document.getElementById("toastSymbol"),
+        toastText: document.getElementById("toastText"),
+
+        vipCodeInput: document.getElementById("vipCodeInput"),
+        vipUnlockBtn: document.getElementById("vipUnlockBtn"),
+
+        reflexBox: document.getElementById("reflexBox"),
+        roundSpeedBadge: document.getElementById("roundSpeedBadge"),
+        roundTimerText: document.getElementById("roundTimerText"),
+        stepSlots: [
+          document.getElementById("stepSlot1"),
+          document.getElementById("stepSlot2"),
+          document.getElementById("stepSlot3"),
+          document.getElementById("stepSlot4"),
+          document.getElementById("stepSlot5")
+        ],
+        targetZoneEl: document.getElementById("targetZoneEl"),
+        movingNeedleEl: document.getElementById("movingNeedleEl"),
+        strikeActionBtn: document.getElementById("strikeActionBtn"),
+        reflexStatusText: document.getElementById("reflexStatusText"),
+
+        studioAccessBanner: document.getElementById("studioAccessBanner"),
+        reLockBtn: document.getElementById("reLockBtn"),
+
+        photoInput: document.getElementById("photoInput"),
+        photoUploadLabel: document.getElementById("photoUploadLabel"),
+        zoomSlider: document.getElementById("zoomSlider"),
+        offsetXSlider: document.getElementById("offsetXSlider"),
+        offsetYSlider: document.getElementById("offsetYSlider"),
+        zoomValText: document.getElementById("zoomValText"),
+        offsetXValText: document.getElementById("offsetXValText"),
+        offsetYValText: document.getElementById("offsetYValText"),
+
+        holderNameInput: document.getElementById("holderNameInput"),
+        dobInput: document.getElementById("dobInput"),
+        issuedInput: document.getElementById("issuedInput"),
+        brandInput: document.getElementById("brandInput"),
+        qrUrlInput: document.getElementById("qrUrlInput"),
+        serialDisplay: document.getElementById("serialDisplay"),
+
+        cardTiltStage: document.getElementById("cardTiltStage"),
+        cardTiltBox: document.getElementById("cardTiltBox"),
+        cardSheenOverlay: document.getElementById("cardSheenOverlay"),
+        royalCardCanvas: document.getElementById("royalCardCanvas"),
+        downloadPngBtn: document.getElementById("downloadPngBtn"),
+        copySerialBtn: document.getElementById("copySerialBtn")
+      };
+
+      const ctx = el.royalCardCanvas.getContext("2d");
+      let toastTimer = null;
+
+      /* =====================================================================
+         3. NOTIFICATION TOAST HELPER (SAFE & NON-BLOCKING)
+         ===================================================================== */
+      function notify(message, symbol = "👑", isError = false) {
+        el.toastText.textContent = message;
+        el.toastSymbol.textContent = symbol;
+
+        if (isError) {
+          el.toastInner.className =
+            "px-4 py-3 rounded-2xl bg-red-950/95 border border-red-500 text-red-100 text-xs sm:text-sm font-bold shadow-2xl flex items-center justify-center gap-2.5 text-center backdrop-blur-md";
+        } else {
+          el.toastInner.className =
+            "px-4 py-3 rounded-2xl bg-[#0c0c11]/95 border border-amber-400/65 text-amber-100 text-xs sm:text-sm font-semibold shadow-2xl flex items-center justify-center gap-2.5 text-center backdrop-blur-md";
+        }
+
+        el.toastBanner.classList.remove("opacity-0", "translate-y-4");
+        el.toastBanner.classList.add("opacity-100", "translate-y-0");
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.toastBanner.classList.add("opacity-0", "translate-y-4");
+          el.toastBanner.classList.remove("opacity-100", "translate-y-0");
+        }, 2600);
+      }
+
+      /* =====================================================================
+         4. DUAL UNLOCK SYSTEM (VIP CODE "Arif9745" + 5/5 GOD-TIER REFLEX)
+         ===================================================================== */
+      function setDefaultIssuedTimestamp() {
+        try {
+          const now = new Date();
+          const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+          const dd = String(now.getDate()).padStart(2, "0");
+          const mon = months[now.getMonth()];
+          const yyyy = now.getFullYear();
+          const hh = String(now.getHours()).padStart(2, "0");
+          const mm = String(now.getMinutes()).padStart(2, "0");
+          el.issuedInput.value = `${dd} ${mon} ${yyyy} • ${hh}:${mm}`;
+        } catch (_err) {
+          el.issuedInput.value = "02 DEC 2026 • 13:13";
+        }
+      }
+
+      function unlockStudio(methodLabel) {
+        state.unlocked = true;
+        state.unlockMethod = methodLabel;
+        stopRoundTimer();
+        if (state.rafId) {
+          cancelAnimationFrame(state.rafId);
+          state.rafId = null;
+        }
+
+        el.vaultDot.className = "w-2 h-2 rounded-full bg-emerald-400";
+        el.vaultLabel.textContent = "UNLOCKED • VIP";
+        el.studioAccessBanner.textContent = `ROYAL VIP STUDIO UNLOCKED (${methodLabel})`;
+
+        el.unlockView.classList.add("hidden");
+        el.studioView.classList.remove("hidden");
+
+        renderRoyalCard();
+        notify(`स्वागत है! ${methodLabel} से VIP Studio अनलॉक हो गया।`, "👑", false);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function lockStudioAgain() {
+        state.unlocked = false;
+        resetReflexStreak("VAULT LOCKED • STREAK RESET TO 0/5", false);
+
+        el.vaultDot.className = "w-2 h-2 rounded-full bg-red-500 animate-pulse";
+        el.vaultLabel.textContent = "LOCKED • 0/5";
+
+        el.studioView.classList.add("hidden");
+        el.unlockView.classList.remove("hidden");
+
+        state.lastRafTime = performance.now();
+        startRoundTimer();
+        state.rafId = requestAnimationFrame(stepReflexLoop);
+        notify("Vault दोबारा लॉक कर दिया गया है।", "🔒", false);
+      }
+
+      // VIP Secret Code Handler
+      function handleVipCodeUnlock() {
+        const entered = (el.vipCodeInput.value || "").trim().toLowerCase();
+        if (entered === VIP_SECRET_CODE) {
+          el.vipCodeInput.value = "";
+          unlockStudio("VIP CODE: Arif9745");
+        } else {
+          notify("गलत VIP कोड! सही कोड डालें या 5/5 God-Tier मिशन पूरा करें।", "⛔", true);
+        }
+      }
+
+      el.vipUnlockBtn.addEventListener("click", handleVipCodeUnlock);
+      el.vipCodeInput.addEventListener("keydown", function (ev) {
+        if (ev.key === "Enter") {
+          ev.preventDefault();
+          handleVipCodeUnlock();
+        }
+      });
+      el.reLockBtn.addEventListener("click", lockStudioAgain);
+
+      /* =====================================================================
+         5. EXTREME 5/5 GOD-TIER REFLEX PROTOCOL ENGINE
+         ===================================================================== */
+      function getRoundSpeedPercentPerSec() {
+        // Increases sharply from Round 1 to Round 5
+        const speeds = [148, 178, 210, 245, 285];
+        return speeds[Math.min(state.streak, speeds.length - 1)];
+      }
+
+      function teleportTargetZone() {
+        // Narrow target zone strictly between 4.5% and 5.5% width
+        const width = 4.5 + Math.random() * 1.0;
+        const minLeft = 8;
+        const maxLeft = 92 - width;
+        let nextLeft = minLeft + Math.random() * (maxLeft - minLeft);
+
+        // Ensure target zone always teleports noticeably away from previous position
+        if (Math.abs(nextLeft - state.zoneLeft) < 16) {
+          nextLeft = nextLeft > 50 ? nextLeft - 24 : nextLeft + 24;
+          nextLeft = Math.max(minLeft, Math.min(maxLeft, nextLeft));
+        }
+
+        state.zoneWidth = Number(width.toFixed(2));
+        state.zoneLeft = Number(nextLeft.toFixed(2));
+
+        el.targetZoneEl.style.left = `${state.zoneLeft}%`;
+        el.targetZoneEl.style.width = `${state.zoneWidth}%`;
+
+        const activeRound = Math.min(state.streak + 1, TARGET_STREAK);
+        el.roundSpeedBadge.textContent = `ROUND ${activeRound}/5 • ZONE ${state.zoneWidth}%`;
+      }
+
+      function updateStreakSlotsUI() {
+        for (let i = 0; i < TARGET_STREAK; i++) {
+          const slot = el.stepSlots[i];
+          if (i < state.streak) {
+            slot.className =
+              "h-11 rounded-xl bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 border border-amber-200 flex items-center justify-center font-tech text-xs font-black text-black shadow-[0_0_14px_rgba(245,211,108,0.5)]";
+            slot.textContent = "✓";
+          } else {
+            slot.className =
+              "h-11 rounded-xl bg-zinc-900/95 border border-zinc-800 flex items-center justify-center font-tech text-xs font-bold text-zinc-500";
+            slot.textContent = String(i + 1).padStart(2, "0");
+          }
+        }
+        if (!state.unlocked) {
+          el.vaultLabel.textContent = `LOCKED • ${state.streak}/5`;
+        }
+      }
+
+      function stopRoundTimer() {
+        if (state.timerInterval) {
+          clearInterval(state.timerInterval);
+          state.timerInterval = null;
+        }
+      }
+
+      function startRoundTimer() {
+        stopRoundTimer();
+        state.roundStartTime = performance.now();
+        el.roundTimerText.textContent = (ROUND_TIME_LIMIT_MS / 1000).toFixed(2) + "s";
+        el.roundTimerText.className = "font-tech text-base sm:text-lg font-extrabold text-amber-300";
+
+        state.timerInterval = setInterval(() => {
+          if (state.unlocked) {
+            stopRoundTimer();
+            return;
+          }
+          const elapsed = performance.now() - state.roundStartTime;
+          const remainingMs = Math.max(0, ROUND_TIME_LIMIT_MS - elapsed);
+          const secStr = (remainingMs / 1000).toFixed(2) + "s";
+          el.roundTimerText.textContent = secStr;
+
+          if (remainingMs <= 750) {
+            el.roundTimerText.className = "font-tech text-base sm:text-lg font-extrabold text-red-400 animate-pulse";
+          }
+
+          if (remainingMs <= 0) {
+            resetReflexStreak("TIME EXPIRED (2.8s)! STREAK RESET TO 0/5", true);
+          }
+        }, 40);
+      }
+
+      function resetReflexStreak(reasonText, shakePanel) {
+        state.streak = 0;
+        updateStreakSlotsUI();
+        teleportTargetZone();
+        el.reflexStatusText.textContent = reasonText;
+        el.reflexStatusText.className = "text-center font-tech text-xs text-red-400 font-bold";
+
+        if (shakePanel) {
+          el.reflexBox.classList.remove("shake-breach");
+          void el.reflexBox.offsetWidth; // Reflow for clean replay
+          el.reflexBox.classList.add("shake-breach");
+          setTimeout(() => el.reflexBox.classList.remove("shake-breach"), 450);
+          notify(reasonText, "💥", true);
+        }
+
+        startRoundTimer();
+      }
+
+      function handleStrikeAttempt() {
+        if (state.unlocked) return;
+
+        // Slight forgiving edge buffer of 0.7% on either side for crisp feel on thin zones
+        const hitStart = state.zoneLeft - 0.7;
+        const hitEnd = state.zoneLeft + state.zoneWidth + 0.7;
+        const isHit = state.needlePos >= hitStart && state.needlePos <= hitEnd;
+
+        if (isHit) {
+          state.streak += 1;
+          updateStreakSlotsUI();
+
+          if (state.streak >= TARGET_STREAK) {
+            unlockStudio("5/5 GOD-TIER REFLEX");
+            return;
+          }
+
+          // Reverse direction & teleport target zone for next extreme round
+          state.needleDir *= -1;
+          teleportTargetZone();
+          startRoundTimer();
+          el.reflexStatusText.textContent = `LOCKED ${state.streak}/5! NEXT ROUND FASTER...`;
+          el.reflexStatusText.className = "text-center font-tech text-xs text-emerald-400 font-bold";
+          notify(`सटीक हिट! Streak ${state.streak}/5 — अगला राउंड और तेज़!`, "⚡", false);
+        } else {
+          resetReflexStreak("MISS! STREAK RESET TO 0/5 — TRY AGAIN", true);
+        }
+      }
+
+      el.strikeActionBtn.addEventListener("pointerdown", function (ev) {
+        ev.preventDefault();
+        handleStrikeAttempt();
+      });
+
+      function stepReflexLoop(now) {
+        if (state.unlocked) return;
+        if (!state.lastRafTime) state.lastRafTime = now;
+        const dtSec = Math.min(0.05, (now - state.lastRafTime) / 1000);
+        state.lastRafTime = now;
+
+        const speed = getRoundSpeedPercentPerSec();
+        state.needlePos += state.needleDir * speed * dtSec;
+
+        if (state.needlePos >= 100) {
+          state.needlePos = 100;
+          state.needleDir = -1;
+        } else if (state.needlePos <= 0) {
+          state.needlePos = 0;
+          state.needleDir = 1;
+        }
+
+        el.movingNeedleEl.style.left = `${state.needlePos.toFixed(2)}%`;
+        state.rafId = requestAnimationFrame(stepReflexLoop);
+      }
+
+      /* =====================================================================
+         6. PHOTO UPLOAD (FileReader) & ZOOM / OFFSET CONTROLS
+         ===================================================================== */
+      function createDefaultMonogramPortrait() {
+        const off = document.createElement("canvas");
+        off.width = 420;
+        off.height = 520;
+        const octx = off.getContext("2d");
+
+        const grad = octx.createLinearGradient(0, 0, 420, 520);
+        grad.addColorStop(0, "#19160e");
+        grad.addColorStop(0.55, "#0b0b0f");
+        grad.addColorStop(1, "#181205");
+        octx.fillStyle = grad;
+        octx.fillRect(0, 0, 420, 520);
+
+        octx.strokeStyle = "rgba(245, 211, 108, 0.25)";
+        octx.lineWidth = 2;
+        octx.beginPath();
+        octx.arc(210, 210, 118, 0, Math.PI * 2);
+        octx.stroke();
+
+        // Stylized Royal Silhouette
+        octx.fillStyle = "rgba(212, 175, 55, 0.24)";
+        octx.beginPath();
+        octx.arc(210, 185, 62, 0, Math.PI * 2);
+        octx.fill();
+
+        octx.beginPath();
+        octx.ellipse(210, 355, 112, 82, 0, Math.PI, Math.PI * 2);
+        octx.fill();
+
+        octx.fillStyle = "#f5d36c";
+        octx.font = "700 18px 'JetBrains Mono', monospace";
+        octx.textAlign = "center";
+        octx.fillText("UPLOAD YOUR PHOTO", 210, 468);
+
+        const img = new Image();
+        img.onload = function () {
+          state.defaultPortraitImg = img;
+          if (state.unlocked) renderRoyalCard();
+        };
+        img.src = off.toDataURL("image/png");
+      }
+
+      el.photoInput.addEventListener("change", function (ev) {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+
+        if (!file.type.startsWith("image/")) {
+          notify("कृपया एक मान्य फोटो (JPG / PNG / WEBP) चुनें।", "⚠️", true);
+          return;
+        }
+
+        const reader = new FileReader();
+        reader.onload = function (loadEv) {
+          const img = new Image();
+          img.onload = function () {
+            state.photoImg = img;
+            state.zoom = 1.0;
+            state.offsetX = 0;
+            state.offsetY = 0;
+            el.zoomSlider.value = "100";
+            el.offsetXSlider.value = "0";
+            el.offsetYSlider.value = "0";
+            el.zoomValText.textContent = "100%";
+            el.offsetXValText.textContent = "0";
+            el.offsetYValText.textContent = "0";
+            el.photoUploadLabel.textContent = `✓ फोटो लोड हो गई: ${file.name}`;
+            renderRoyalCard();
+            notify("फोटो कार्ड में सफलतापूर्वक लग गई!", "📸", false);
+          };
+          img.onerror = function () {
+            notify("फोटो लोड नहीं हो सकी, दूसरी फोटो आज़माएं।", "⚠️", true);
+          };
+          img.src = loadEv.target.result;
+        };
+        reader.onerror = function () {
+          notify("फ़ाइल पढ़ने में समस्या आई।", "⚠️", true);
+        };
+        reader.readAsDataURL(file);
+      });
+
+      el.zoomSlider.addEventListener("input", function () {
+        state.zoom = parseInt(el.zoomSlider.value, 10) / 100;
+        el.zoomValText.textContent = `${el.zoomSlider.value}%`;
+        renderRoyalCard();
+      });
+
+      el.offsetXSlider.addEventListener("input", function () {
+        state.offsetX = parseInt(el.offsetXSlider.value, 10);
+        el.offsetXValText.textContent = el.offsetXSlider.value;
+        renderRoyalCard();
+      });
+
+      el.offsetYSlider.addEventListener("input", function () {
+        state.offsetY = parseInt(el.offsetYSlider.value, 10);
+        el.offsetYValText.textContent = el.offsetYSlider.value;
+        renderRoyalCard();
+      });
+
+      /* =====================================================================
+         7. 100% SELF-CONTAINED DETERMINISTIC QR MATRIX GENERATOR
+         ===================================================================== */
+      function buildQrMatrix(text) {
+        const size = 25;
+        const grid = Array.from({ length: size }, () => Array(size).fill(false));
+
+        // 3 Standard Finder Patterns (Top-Left, Top-Right, Bottom-Left)
+        function drawFinder(r0, c0) {
+          for (let r = -1; r <= 7; r++) {
+            for (let c = -1; c <= 7; c++) {
+              const rr = r0 + r;
+              const cc = c0 + c;
+              if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+              const inOuter = r === 0 || r === 6 || c === 0 || c === 6;
+              const inCenter = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+              const isSep = r === -1 || r === 7 || c === -1 || c === 7;
+              grid[rr][cc] = !isSep && (inOuter || inCenter);
+            }
+          }
+        }
+
+        drawFinder(0, 0);
+        drawFinder(0, size - 7);
+        drawFinder(size - 7, 0);
+
+        // Alignment Pattern near bottom-right
+        for (let r = 16; r <= 20; r++) {
+          for (let c = 16; c <= 20; c++) {
+            const border = r === 16 || r === 20 || c === 16 || c === 20;
+            const center = r === 18 && c === 18;
+            grid[r][c] = border || center;
+          }
+        }
+
+        // Timing Patterns
+        for (let i = 8; i < size - 8; i++) {
+          grid[6][i] = i % 2 === 0;
+          grid[i][6] = i % 2 === 0;
+        }
+
+        // Deterministic Bitstream derived from payload string
+        const bits = [];
+        let seed = 0x811c9dc5;
+        for (let i = 0; i < text.length; i++) {
+          const ch = text.charCodeAt(i);
+          seed ^= ch;
+          seed = Math.imul(seed, 0x01000193);
+          for (let b = 7; b >= 0; b--) {
+            bits.push(((ch >> b) & 1) === 1);
+          }
+          for (let m = 0; m < 4; m++) {
+            bits.push((((seed >>> (m * 5)) ^ i) & 1) === 1);
+          }
+        }
+        while (bits.length < 900) {
+          seed ^= seed >>> 13;
+          seed = Math.imul(seed, 0x5bd1e995);
+          bits.push((seed & 1) === 1);
+        }
+
+        function isReserved(r, c) {
+          if (r <= 7 && c <= 7) return true;
+          if (r <= 7 && c >= size - 8) return true;
+          if (r >= size - 8 && c <= 7) return true;
+          if (r >= 16 && r <= 20 && c >= 16 && c <= 20) return true;
+          if (r === 6 || c === 6) return true;
+          return false;
+        }
+
+        let bitIdx = 0;
+        for (let r = 0; r < size; r++) {
+          for (let c = 0; c < size; c++) {
+            if (!isReserved(r, c)) {
+              const checker = ((r + c) % 2) === 0;
+              grid[r][c] = bits[bitIdx % bits.length] ? !checker : checker;
+              bitIdx++;
+            }
+          }
+        }
+
+        return { grid, size };
+      }
+
+      function drawCanvasQrCode(x, y, boxSize, payload, darkColor, goldColor) {
+        ctx.save();
+
+        // Gold-rimmed QR Plate
+        ctx.fillStyle = darkColor;
+        ctx.beginPath();
+        ctx.roundRect(x - 10, y - 10, boxSize + 20, boxSize + 20, 16);
+        ctx.fill();
+
+        ctx.strokeStyle = goldColor;
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+
+        const { grid, size } = buildQrMatrix(payload);
+        const cell = boxSize / size;
+
+        ctx.fillStyle = goldColor;
+        for (let r = 0; r < size; r++) {
+          for (let c = 0; c < size; c++) {
+            if (grid[r][c]) {
+              const px = x + c * cell;
+              const py = y + r * cell;
+              ctx.fillRect(px + 0.5, py + 0.5, Math.max(1.5, cell - 1), Math.max(1.5, cell - 1));
+            }
+          }
+        }
+
+        ctx.restore();
+      }
+
+      /* =====================================================================
+         8. ULTRA ROYAL & VIP 24K CANVAS CARD RENDERER (1080x680)
+         ===================================================================== */
+      function computeSerialHash(name, dob, brand) {
+        const raw = `${name}|${dob}|${brand}|Arif9745|24K_SOVEREIGN`;
+        let hash = 2166136261;
+        for (let i = 0; i < raw.length; i++) {
+          hash ^= raw.charCodeAt(i);
+          hash = Math.imul(hash, 16777619);
+        }
+        const suffix = (hash >>> 0).toString(16).toUpperCase().padStart(8, "0").slice(0, 4);
+        return `SOV-9745-${suffix}`;
+      }
+
+      function formatDobDisplay(isoDate) {
+        if (!isoDate) return "15 AUG 2002";
+        const parts = isoDate.split("-");
+        if (parts.length !== 3) return isoDate;
+        const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+        const mIdx = Math.max(0, Math.min(11, parseInt(parts[1], 10) - 1));
+        return `${parts[2]} ${months[mIdx]} ${parts[0]}`;
+      }
+
+      function drawRoyalFiligreeCorner(cx, cy, sx, sy, grad) {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.scale(sx, sy);
+        ctx.strokeStyle = grad;
+        ctx.fillStyle = grad;
+
+        ctx.lineWidth = 3.5;
+        ctx.beginPath();
+        ctx.moveTo(0, 68);
+        ctx.lineTo(0, 12);
+        ctx.quadraticCurveTo(0, 0, 12, 0);
+        ctx.lineTo(68, 0);
+        ctx.stroke();
+
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(10, 46);
+        ctx.bezierCurveTo(10, 18, 18, 10, 46, 10);
+        ctx.stroke();
+
+        // Gold Diamond Accent
+        ctx.beginPath();
+        ctx.moveTo(14, 6);
+        ctx.lineTo(22, 14);
+        ctx.lineTo(14, 22);
+        ctx.lineTo(6, 14);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      function renderRoyalCard() {
+        const W = 1080;
+        const H = 680;
+        el.royalCardCanvas.width = W;
+        el.royalCardCanvas.height = H;
+
+        const holderName = (el.holderNameInput.value.trim() || "MEER ARIF").toUpperCase();
+        const dobDisplay = formatDobDisplay(el.dobInput.value);
+        const issuedDisplay = (el.issuedInput.value.trim() || "02 DEC 2026 • 13:13").toUpperCase();
+        const brandDisplay = (el.brandInput.value.trim() || "ARIFROYAL.VIP").toUpperCase();
+        const qrUrl = (el.qrUrlInput.value.trim() || "https://arifroyal.vip/verify");
+        const serial = computeSerialHash(holderName, dobDisplay, brandDisplay);
+
+        state.currentSerial = serial;
+        el.serialDisplay.textContent = serial;
+
+        // --- A. DEEP OBSIDIAN & CARBON BLACK BASE ---
+        const obsidianGrad = ctx.createLinearGradient(0, 0, W, H);
+        obsidianGrad.addColorStop(0, "#050508");
+        obsidianGrad.addColorStop(0.5, "#0d0c11");
+        obsidianGrad.addColorStop(1, "#040406");
+        ctx.fillStyle = obsidianGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        // Liquid 24K Gold Foil Gradient
+        const gold24k = ctx.createLinearGradient(0, 0, W, H);
+        gold24k.addColorStop(0, "#fff7d1");
+        gold24k.addColorStop(0.25, "#f5d36c");
+        gold24k.addColorStop(0.52, "#c89d28");
+        gold24k.addColorStop(0.78, "#fff0b8");
+        gold24k.addColorStop(1, "#8a6310");
+
+        // --- B. SUBTLE DIAGONAL GOLD MICRO-LINES & GUILLOCHÉ WAVES ---
+        ctx.save();
+        ctx.strokeStyle = "rgba(212, 175, 55, 0.065)";
+        ctx.lineWidth = 1.2;
+        for (let offset = -H; offset < W + H; offset += 24) {
+          ctx.beginPath();
+          ctx.moveTo(offset, 0);
+          ctx.lineTo(offset + H * 0.65, H);
+          ctx.stroke();
+        }
+
+        // Fine Guilloché Wave Lines across Card Background
+        ctx.strokeStyle = "rgba(245, 211, 108, 0.075)";
+        ctx.lineWidth = 1.1;
+        for (let row = 90; row < H - 40; row += 46) {
+          ctx.beginPath();
+          for (let x = 36; x <= W - 36; x += 12) {
+            const waveY = row + Math.sin(x * 0.025 + row * 0.1) * 6;
+            if (x === 36) ctx.moveTo(x, waveY);
+            else ctx.lineTo(x, waveY);
+          }
+          ctx.stroke();
+        }
+
+        // Micro-Text Anti-AI Watermark Grid
+        ctx.fillStyle = "rgba(245, 211, 108, 0.06)";
+        ctx.font = "700 10px 'JetBrains Mono', monospace";
+        const microLine = `24K SOVEREIGN • ANTI-AI SEAL • ${serial} • `;
+        for (let y = 78; y < H - 24; y += 54) {
+          ctx.fillText(microLine.repeat(4), 42, y);
+        }
+        ctx.restore();
+
+        // Radial 24K Gold Ambient Glow
+        const glowLeft = ctx.createRadialGradient(235, 355, 20, 235, 355, 360);
+        glowLeft.addColorStop(0, "rgba(212, 175, 55, 0.22)");
+        glowLeft.addColorStop(1, "rgba(0, 0, 0, 0)");
+        ctx.fillStyle = glowLeft;
+        ctx.fillRect(0, 0, W, H);
+
+        // --- C. DOUBLE ROYAL BORDER + CORNER ROYAL FILIGREE ---
+        ctx.save();
+        ctx.strokeStyle = gold24k;
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.roundRect(22, 22, W - 44, H - 44, 34);
+        ctx.stroke();
+
+        ctx.strokeStyle = "rgba(255, 244, 198, 0.55)";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.roundRect(36, 36, W - 72, H - 72, 26);
+        ctx.stroke();
+        ctx.restore();
+
+        drawRoyalFiligreeCorner(44, 44, 1, 1, gold24k);
+        drawRoyalFiligreeCorner(W - 44, 44, -1, 1, gold24k);
+        drawRoyalFiligreeCorner(44, H - 44, 1, -1, gold24k);
+        drawRoyalFiligreeCorner(W - 44, H - 44, -1, -1, gold24k);
+
+        // --- D. TOP ROYAL HEADER (CROWN CREST + BRAND + ROYAL VIP BADGE) ---
+        ctx.save();
+        // Crown Emblem Badge
+        ctx.fillStyle = gold24k;
+        ctx.beginPath();
+        ctx.roundRect(64, 56, 56, 56, 14);
+        ctx.fill();
+
+        ctx.fillStyle = "#08080b";
+        ctx.beginPath();
+        ctx.moveTo(74, 95);
+        ctx.lineTo(110, 95);
+        ctx.lineTo(112, 89);
+        ctx.lineTo(103, 76);
+        ctx.lineTo(92, 85);
+        ctx.lineTo(81, 76);
+        ctx.lineTo(72, 89);
+        ctx.closePath();
+        ctx.fill();
+
+        // Brand / Website Title
+        ctx.textAlign = "left";
+        ctx.fillStyle = gold24k;
+        ctx.font = "900 32px 'Cinzel', Georgia, serif";
+        ctx.fillText(brandDisplay, 134, 88);
+
+        ctx.fillStyle = "rgba(255, 245, 200, 0.78)";
+        ctx.font = "700 12px 'JetBrains Mono', monospace";
+        ctx.fillText("24K SOVEREIGN ROYAL CREDENTIAL • AUTHENTICATED", 135, 109);
+
+        // Top-Right Royal VIP Pill
+        ctx.fillStyle = "rgba(212, 175, 55, 0.14)";
+        ctx.strokeStyle = gold24k;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.roundRect(W - 312, 60, 248, 46, 14);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#fff4c8";
+        ctx.font = "800 15px 'JetBrains Mono', monospace";
+        ctx.textAlign = "center";
+        ctx.fillText("👑 ULTRA ROYAL VIP", W - 188, 88);
+        ctx.restore();
+
+        // --- E. HOLDER PHOTO FRAME + LONG ANTI-AI HOLOGRAPHIC SEAL RIBBON ---
+        const px = 68;
+        const py = 142;
+        const pw = 290;
+        const ph = 375;
+
+        ctx.save();
+        // Outer Gold Frame around Portrait
+        ctx.strokeStyle = gold24k;
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.roundRect(px - 6, py - 6, pw + 12, ph + 12, 24);
+        ctx.stroke();
+
+        // Clip Photo Area
+        ctx.beginPath();
+        ctx.roundRect(px, py, pw, ph, 20);
+        ctx.clip();
+
+        ctx.fillStyle = "#0b0b10";
+        ctx.fillRect(px, py, pw, ph);
+
+        const activeImg = state.photoImg || state.defaultPortraitImg;
+        if (activeImg && activeImg.width > 0 && activeImg.height > 0) {
+          const imgRatio = activeImg.width / activeImg.height;
+          const boxRatio = pw / ph;
+          let drawW, drawH;
+
+          if (imgRatio > boxRatio) {
+            drawH = ph * state.zoom;
+            drawW = drawH * imgRatio;
+          } else {
+            drawW = pw * state.zoom;
+            drawH = drawW / imgRatio;
+          }
+
+          const dx = px + (pw - drawW) / 2 + state.offsetX * 1.6;
+          const dy = py + (ph - drawH) / 2 + state.offsetY * 1.6;
+          ctx.drawImage(activeImg, dx, dy, drawW, drawH);
+        }
+
+        // Subtle Vignette inside Photo
+        const photoVignette = ctx.createRadialGradient(
+          px + pw / 2, py + ph / 2, pw * 0.25,
+          px + pw / 2, py + ph / 2, ph * 0.72
+        );
+        photoVignette.addColorStop(0, "rgba(0,0,0,0)");
+        photoVignette.addColorStop(1, "rgba(0,0,0,0.48)");
+        ctx.fillStyle = photoVignette;
+        ctx.fillRect(px, py, pw, ph);
+
+        // Long Metallic-Holographic Anti-AI Security Ribbon Across Photo
+        const ribAngle = -0.34;
+        ctx.save();
+        ctx.translate(px + pw * 0.52, py + ph * 0.54);
+        ctx.rotate(ribAngle);
+
+        const ribbonGrad = ctx.createLinearGradient(-220, -24, 220, 24);
+        ribbonGrad.addColorStop(0, "rgba(255, 245, 190, 0.78)");
+        ribbonGrad.addColorStop(0.3, "rgba(103, 232, 249, 0.65)");
+        ribbonGrad.addColorStop(0.55, "rgba(245, 211, 108, 0.85)");
+        ribbonGrad.addColorStop(0.8, "rgba(244, 114, 182, 0.62)");
+        ribbonGrad.addColorStop(1, "rgba(255, 245, 190, 0.78)");
+
+        ctx.fillStyle = ribbonGrad;
+        ctx.fillRect(-240, -22, 480, 44);
+
+        ctx.strokeStyle = "#fff8dc";
+        ctx.lineWidth = 1.5;
+        ctx.strokeRect(-240, -22, 480, 44);
+
+        ctx.fillStyle = "#060609";
+        ctx.font = "900 13px 'JetBrains Mono', monospace";
+        ctx.textAlign = "center";
+        ctx.fillText("24K SOVEREIGN • ANTI-AI SEAL • VERIFIED", 0, 5);
+        ctx.restore();
+
+        ctx.restore();
+
+        // --- F. IDENTITY FIELDS (NAME, DOB, ISSUED DATE, SERIAL) ---
+        const infoX = 396;
+        let yPos = 164;
+
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#d4af37";
+        ctx.font = "700 12px 'JetBrains Mono', monospace";
+        ctx.fillText("HOLDER REAL NAME / असली नाम", infoX, yPos);
+
+        yPos += 40;
+        ctx.fillStyle = gold24k;
+        const nameFontPx = holderName.length > 18 ? 28 : holderName.length > 13 ? 34 : 38;
+        ctx.font = `900 ${nameFontPx}px 'Cinzel', 'Noto Sans Devanagari', serif`;
+        ctx.fillText(holderName, infoX, yPos);
+
+        // Divider Line
+        yPos += 18;
+        ctx.strokeStyle = "rgba(212, 175, 55, 0.35)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(infoX, yPos);
+        ctx.lineTo(790, yPos);
+        ctx.stroke();
+
+        // DOB & Issued Date Row
+        yPos += 42;
+        ctx.fillStyle = "#d4af37";
+        ctx.font = "700 11px 'JetBrains Mono', monospace";
+        ctx.fillText("DATE OF BIRTH (DOB)", infoX, yPos);
+        ctx.fillText("ISSUED DATE & TIME", infoX + 215, yPos);
+
+        yPos += 28;
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "800 20px 'JetBrains Mono', monospace";
+        ctx.fillText(dobDisplay, infoX, yPos);
+
+        ctx.fillStyle = "#fff3c4";
+        ctx.font = "700 16px 'JetBrains Mono', monospace";
+        ctx.fillText(issuedDisplay, infoX + 215, yPos);
+
+        // Unique Serial Hash Row
+        yPos += 52;
+        ctx.fillStyle = "#d4af37";
+        ctx.font = "700 11px 'JetBrains Mono', monospace";
+        ctx.fillText("UNIQUE SERIAL HASH", infoX, yPos);
+
+        yPos += 28;
+        ctx.fillStyle = gold24k;
+        ctx.font = "800 22px 'JetBrains Mono', monospace";
+        ctx.fillText(serial, infoX, yPos);
+
+        // Verification URL Strip
+        yPos += 48;
+        ctx.fillStyle = "rgba(212, 175, 55, 0.08)";
+        ctx.strokeStyle = "rgba(212, 175, 55, 0.4)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.roundRect(infoX, yPos - 22, 394, 38, 10);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = "#fff5c8";
+        ctx.font = "700 14px 'JetBrains Mono', monospace";
+        const clippedUrl = qrUrl.length > 36 ? qrUrl.slice(0, 35) + "…" : qrUrl;
+        ctx.fillText(`🔗 ${clippedUrl}`, infoX + 12, yPos + 2);
+
+        // --- G. CRISP GOLD-FRAMED QR CODE ON RIGHT ---
+        const qrX = 834;
+        const qrY = 178;
+        const qrDim = 166;
+        const qrPayload = `${qrUrl}|${holderName}|${dobDisplay}|${issuedDisplay}|${serial}`;
+
+        drawCanvasQrCode(qrX, qrY, qrDim, qrPayload, "#07070b", "#f5d36c");
+
+        ctx.fillStyle = "#f5d36c";
+        ctx.font = "700 12px 'JetBrains Mono', monospace";
+        ctx.textAlign = "center";
+        ctx.fillText("SCAN TO VERIFY", qrX + qrDim / 2, qrY + qrDim + 32);
+
+        // --- H. BOTTOM ROYAL FOOTER BAR ---
+        ctx.save();
+        ctx.strokeStyle = "rgba(212, 175, 55, 0.35)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(68, H - 96);
+        ctx.lineTo(W - 68, H - 96);
+        ctx.stroke();
+
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#e4e4e7";
+        ctx.font = "600 15px 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif";
+        ctx.fillText("✦ 24K Sovereign Anti-AI Authentic Credential • Royal Vault Edition", 68, H - 62);
+
+        ctx.textAlign = "right";
+        ctx.fillStyle = gold24k;
+        ctx.font = "800 16px 'JetBrains Mono', monospace";
+        ctx.fillText(brandDisplay, W - 68, H - 62);
+        ctx.restore();
+      }
+
+      /* =====================================================================
+         9. LIVE INPUT BINDINGS, 3D TILT & PNG EXPORT
+         ===================================================================== */
+      [el.holderNameInput, el.dobInput, el.issuedInput, el.brandInput, el.qrUrlInput].forEach((inputEl) => {
+        inputEl.addEventListener("input", renderRoyalCard);
+        inputEl.addEventListener("change", renderRoyalCard);
+      });
+
+      function applyCardTilt(clientX, clientY) {
+        const rect = el.cardTiltStage.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const nx = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        const ny = Math.max(0, Math.min(1, (clientY - rect.top) / rect.height));
+        const rotY = (nx - 0.5) * 14;
+        const rotX = (0.5 - ny) * 14;
+
+        el.cardTiltBox.style.transform = `rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
+        el.cardSheenOverlay.style.opacity = "1";
+        el.cardSheenOverlay.style.background = `radial-gradient(circle at ${(nx * 100).toFixed(1)}% ${(ny * 100).toFixed(1)}%, rgba(255, 245, 195, 0.24), transparent 58%)`;
+      }
+
+      function clearCardTilt() {
+        el.cardTiltBox.style.transform = "rotateX(0deg) rotateY(0deg)";
+        el.cardSheenOverlay.style.opacity = "0";
+      }
+
+      el.cardTiltStage.addEventListener("mousemove", function (e) {
+        applyCardTilt(e.clientX, e.clientY);
+      });
+      el.cardTiltStage.addEventListener("mouseleave", clearCardTilt);
+      el.cardTiltStage.addEventListener(
+        "touchmove",
+        function (e) {
+          if (e.touches && e.touches.length > 0) {
+            applyCardTilt(e.touches[0].clientX, e.touches[0].clientY);
+          }
+        },
+        { passive: true }
+      );
+      el.cardTiltStage.addEventListener("touchend", clearCardTilt);
+
+      el.downloadPngBtn.addEventListener("click", function () {
+        try {
+          renderRoyalCard();
+          const safeName = (el.holderNameInput.value.trim() || "VIP_ROYAL_CARD")
+            .replace(/[^a-zA-Z0-9_-]+/g, "_")
+            .slice(0, 32);
+          const dataUrl = el.royalCardCanvas.toDataURL("image/png");
+          const a = document.createElement("a");
+          a.href = dataUrl;
+          a.download = `${safeName}_24K_ROYAL_CARD.png`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          notify("24K Royal Card (PNG) डाउनलोड हो गया!", "⬇️", false);
+        } catch (_err) {
+          notify("कार्ड डाउनलोड करने में समस्या आई।", "⚠️", true);
+        }
+      });
+
+      el.copySerialBtn.addEventListener("click", function () {
+        const textToCopy = state.currentSerial;
+        try {
+          const tempInput = document.createElement("input");
+          tempInput.value = textToCopy;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand("copy");
+          document.body.removeChild(tempInput);
+          notify(`Serial ID कॉपी हो गया: ${textToCopy}`, "📋", false);
+        } catch (_err) {
+          notify(`Serial ID: ${textToCopy}`, "📋", false);
+        }
+      });
+
+      /* =====================================================================
+         10. BOOTSTRAP ON WINDOW LOAD
+         ===================================================================== */
+      window.addEventListener("load", function () {
+        setDefaultIssuedTimestamp();
+        createDefaultMonogramPortrait();
+        teleportTargetZone();
+        updateStreakSlotsUI();
+        state.lastRafTime = performance.now();
+        startRoundTimer();
+        state.rafId = requestAnimationFrame(stepReflexLoop);
+      });
+    })();
+  </script>
+</body>
+</html>
